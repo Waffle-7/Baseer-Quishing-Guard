@@ -1,0 +1,3 @@
+# Baseer API — Python deps live under backend/.
+# From repo root: pip install -r requirements.txt
+-r backend/requirements.txt
